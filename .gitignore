@@ -1,0 +1,33 @@
+# Ambientes virtuais e caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+ENV/
+pyvenv.cfg
+.python-version
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Dados de negócio, relatórios, bancos e listas reais (LGPD)
+ListaVendedores*.csv
+!ListaVendedores*.example.csv
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+database/
+*_download/
+
+# Logs, capturas de erro e drivers locais
+*.log
+*.log.*
+erro_*.png
+*.crdownload
+msedgedriver.exe
+chromedriver.exe
+.wdm/

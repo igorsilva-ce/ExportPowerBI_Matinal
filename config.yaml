@@ -1,0 +1,28 @@
+main:
+  quantidade_processos: 3
+  lista_vendedores_completa: "./ListaVendedoresFull.csv"
+  encerrar_processos:
+    - "chrome.exe"
+    - "chromedriver.exe"
+    - "msedge.exe"
+    - "msedgedriver.exe"
+    - "iexplorer.exe"
+
+power_bi:
+  power_bi_url: "https://app.powerbi.com/"
+  nome_relatorio: "Matinal"
+  navegador_oculto: false
+
+email:
+  enviar: false
+  smtp_porta: 587
+  smtp_starttls: true
+  corpo: "./mail.html"
+
+log:
+  arquivo_log: "./logs.log"
+  dias: 2
+  backup_qtd: 2
+  log_level: "DEBUG"
+  console_log_level: "INFO"
+  file_log_level: "INFO"
